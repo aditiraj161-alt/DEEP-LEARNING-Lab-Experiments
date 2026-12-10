@@ -1,0 +1,37 @@
+# Artificial Neural Network Lab Experiments
+
+## Overview
+This repository contains five Artificial Neural Network (ANN) experiments implemented using Google Colab and Python.
+
+## Experiments
+1. Handwritten Digit Recognition using MNIST
+2. Email/SMS Spam Classification
+3. House Price Prediction
+4. Flower Classification using Iris Dataset
+5. Effect of Hidden Layers and Hyperparameters using Breast Cancer Dataset
+
+## Tools and Technologies
+- Python
+- Google Colab
+- TensorFlow / Keras
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+## Google Colab Notebook
+[Click here to open the Google Colab notebook] https://colab.research.google.com/drive/1JXCvo1TQETQU-Hui3VSRKD5dP4pDVvGP?usp=sharing
+
+## Evaluation Metrics
+Classification experiments use:
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+
+The House Price Prediction experiment uses regression evaluation metrics such as MAE, MSE, RMSE, and R².
+
+## Author
+B.Tech CSE (AI & ML)
